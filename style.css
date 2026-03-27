@@ -1,0 +1,62 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+      font-family: "Oswald", sans-serif;
+}
+.logo{
+    height: 10vh;
+}
+.navbar{
+    background-color: white;
+}
+
+.bag2{
+        /* background-color: white;
+        border-color: #FFC107;    */
+        width: 2.5rem;
+        height:2.5rem;
+    }
+.buttons{
+    gap: 4rem;
+}
+.nav-links{
+    width:9rem;
+    border-color:#FFC107;
+    font-weight: bold;
+    color: black;
+}
+.nav-links:hover{
+    border-color:#FFC107;
+    color: black;
+}
+.container{
+    background-color:#FFFCF7;
+}
+.card{
+    /* width:17rem; */
+    border-radius:1rem;
+    border-color: white;
+}
+.card-img-top{
+ width: 15rem;
+}
+.cart{
+    border-color:#FFC107;
+    font-weight: bold;
+    float: right;
+
+}
+.email{
+    font-size: 2rem;
+    color: #FFC107;
+}
+.icon{
+    font-size: 2rem;
+    background-color: white;
+}
+.list{
+    list-style: none;
+}
